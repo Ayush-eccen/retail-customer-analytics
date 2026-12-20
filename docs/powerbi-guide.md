@@ -1,4 +1,4 @@
-# Power BI dashboard build (new companion guide)
+# Power BI dashboard guide
 
 1. Open Power BI Desktop → Get Data → Text/CSV → outputs/customer_clean.csv.
 2. Name the table customer. Verify purchase_amount, age and previous_purchases are whole numbers and review_rating is decimal.
@@ -23,4 +23,4 @@ Format value measures in USD and rates as percentages.
    - Slicers: season, category, age_group, subscription_status.
 5. Validate unfiltered cards against outputs/metrics.json and save the new file as retail_customer_dashboard.pbix.
 
-The reference/upstream_dashboard.pbix is the original author's file, not a newly built or verified report. A local Windows Power BI Desktop session is required to complete this guide and validate its visuals.
+The repository's saved PBIX is adapted from the upstream report. Its embedded model is unchanged. Rebuild using the steps above if you want a report connected to the cleaned CSV. Verify the results and refresh in Power BI Desktop.

@@ -1,6 +1,6 @@
 from pathlib import Path
 import csv, json, sqlite3
-base = Path(__file__).resolve().parent / 'outputs'
+base = Path(__file__).resolve().parents[1] / 'outputs'
 m = json.loads((base/'metrics.json').read_text())
 with sqlite3.connect(base/'retail.sqlite') as conn:
     n, unique, value = conn.execute('select count(*), count(distinct customer_id), sum(purchase_amount) from customer').fetchone()

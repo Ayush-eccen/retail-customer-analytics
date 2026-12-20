@@ -3,7 +3,7 @@ import csv
 import json
 from pathlib import Path
 
-root = Path(__file__).resolve().parent
+root = Path(__file__).resolve().parents[1]
 fields = ('category','season','age_group','gender','subscription_status','loyalty_segment','discount_applied','item_purchased')
 with (root / 'outputs/customer_clean.csv').open(encoding='utf-8', newline='') as f:
     records = [

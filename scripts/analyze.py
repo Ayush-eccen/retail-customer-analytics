@@ -4,7 +4,7 @@ import json
 import sqlite3
 import pandas as pd
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / 'outputs'
 OUT.mkdir(exist_ok=True)
 df = pd.read_csv(ROOT / 'data/customer_shopping_behavior.csv')

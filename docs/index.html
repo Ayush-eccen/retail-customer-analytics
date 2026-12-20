@@ -27,7 +27,7 @@
 <article class="panel"><h2>Top products</h2><p class="subtitle">Highest recorded purchase value in selection</p><div class="table-wrap"><table><thead><tr><th>Product</th><th>Customers</th><th>Avg rating</th><th>Purchase value</th></tr></thead><tbody id="products"></tbody></table></div></article>
 <article class="panel"><h2>Key observations</h2><p class="subtitle">Calculated from your current filters</p><div id="insights"></div><h2 style="margin-top:22px">Purchase value by season</h2><p class="subtitle">Seasonal categories, not a dated time series</p><div class="bars" id="seasonBars"></div></article>
 </section>
-<footer>Portfolio adaptation using the MIT-licensed source retail dataset. <a href="https://github.com/Ayush-eccen/retail-customer-analytics#project-credits-and-license">Source credits and methodology</a>. Purchase records do not establish causal effects, profit, or time-series growth.</footer></main>
+<footer>Portfolio adaptation using the MIT-licensed source retail dataset. <a href="https://github.com/Ayush-eccen/retail-customer-analytics#source-and-license">Source credits and methodology</a>. Purchase records do not establish causal effects, profit, or time-series growth.</footer></main>
 <script src="assets/data.js"></script>
 <script>
 const byId=id=>document.getElementById(id), money=n=>n.toLocaleString('en-US',{style:'currency',currency:'USD',maximumFractionDigits:0}), usd2=n=>n.toLocaleString('en-US',{style:'currency',currency:'USD',minimumFractionDigits:2,maximumFractionDigits:2}), num=n=>n.toLocaleString('en-US'), pct=n=>n.toFixed(1)+'%';
