@@ -1,0 +1,9 @@
+category,discount_applied,customers,avg_purchase_usd,avg_rating
+Accessories,No,697,60.89,3.77
+Accessories,Yes,543,58.49,3.76
+Clothing,No,1006,60.22,3.73
+Clothing,Yes,731,59.75,3.71
+Footwear,No,340,59.08,3.79
+Footwear,Yes,259,61.8,3.8
+Outerwear,No,180,58.66,3.77
+Outerwear,Yes,144,55.32,3.71

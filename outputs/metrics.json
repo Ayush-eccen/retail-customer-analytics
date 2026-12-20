@@ -1,0 +1,10 @@
+{
+  "rows": 3900,
+  "source_fields": 18,
+  "unique_customers": 3900,
+  "missing_ratings_imputed": 37,
+  "revenue_usd": 233081,
+  "average_purchase_usd": 59.76,
+  "subscriber_pct": 27.0,
+  "discount_pct": 43.0
+}
