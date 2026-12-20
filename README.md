@@ -49,17 +49,18 @@ Prioritize evaluating clothing assortment and inventory given its revenue share.
 - `analyze.py`: reproducible Python pipeline.
 - `sql/business_analysis.sql`: seven SQLite-compatible reports using aggregates, CASE, CTEs and window functions.
 - `outputs/`: clean data, SQLite database, CSV reports and summary metrics.
-- `powerbi/`: dashboard construction guide and suggested DAX measures.
+- `powerbi/`: saved Power BI report, dashboard construction guide and suggested DAX measures.
 - `docs/`: original interactive browser dashboard and static preview.
 - `reference/`: upstream Power BI dashboard and SQL queries (unchanged reference assets; not original work by the portfolio owner).
 
 ## Power BI
 
+- **[Download the saved Power BI report (.pbix)](https://github.com/Ayush-eccen/retail-customer-analytics/raw/refs/heads/main/powerbi/Retail_Customer_Analytics.pbix)** — open in Power BI Desktop.
 - [Download the reference Power BI dashboard (.pbix)](https://github.com/Ayush-eccen/retail-customer-analytics/raw/refs/heads/main/reference/upstream_dashboard.pbix)
 - [Download the cleaned data (.csv)](https://github.com/Ayush-eccen/retail-customer-analytics/raw/refs/heads/main/outputs/customer_clean.csv)
 - [Dashboard guide and DAX measures](powerbi/dashboard_guide.md)
 
-On Windows, open Power BI Desktop, import `outputs/customer_clean.csv`, and follow `powerbi/dashboard_guide.md` to rebuild the dashboard. The reference PBIX may need its original data connection replaced; it has not been opened or refreshed in this environment.
+The saved report is an adaptation of the upstream Power BI report, opened and saved in Power BI Desktop by the portfolio maintainer. Its embedded data model matches the upstream model. The saved PBIX has passed archive integrity checks; source connection refresh has not been verified. To rebuild the dashboard on Windows, import `outputs/customer_clean.csv` and follow `powerbi/dashboard_guide.md`.
 
 ## Project credits and license
 Maintained by Ayush Choudhary. This portfolio adaptation uses the dataset and reference assets from Amlan Mohanty's [MIT-licensed customer analysis tutorial](https://github.com/amlanmohanty1/customer-trends-data-analysis-SQL-Python-PowerBI). The Python pipeline, seven SQL reports, interactive browser dashboard, static preview and companion dashboard guide are AI-assisted additions. The source dataset's external provenance is not independently verified. See [LICENSE](LICENSE) for copyright and license terms.
