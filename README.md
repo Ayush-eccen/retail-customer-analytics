@@ -1,6 +1,14 @@
-# Retail Customer Analytics | Python, SQL & Power BI
+# Retail Customer Analytics
 
-An AI-assisted portfolio adaptation of Amlan Mohanty's [Customer Trends Data Analysis project](https://github.com/amlanmohanty1/customer-trends-data-analysis-SQL-Python-PowerBI). The upstream source is MIT-licensed; the original copyright and license are retained. The CSV, reference dashboard, and reference queries are from that repository. The dataset's external provenance is not separately verified.
+**Portfolio project | Ayush Choudhary** · [GitHub](https://github.com/Ayush-eccen)
+
+**Python · Pandas · SQL · SQLite · Power BI**
+
+An end-to-end retail analytics portfolio project focused on customer purchasing patterns, loyalty, subscriptions, and category performance. The workflow transforms raw customer records into a structured dataset, a reproducible SQL analysis, and business intelligence insights.
+
+| Customer observations | Recorded purchase value | Average purchase | SQL reports |
+|---:|---:|---:|---:|
+| 3,900 | $233,081 | $59.76 | 7 |
 
 ## Business questions
 Which categories drive sales value? Are subscribers spending more per purchase? How does subscription prevalence differ by customer loyalty? How do discounts, age groups, seasons and product performance relate to observed purchase behaviour?
@@ -28,8 +36,8 @@ Prioritize evaluating clothing assortment and inventory given its revenue share.
 
 ## Project contents
 - `data/`: source CSV.
-- `analyze.py`: new reproducible Python pipeline.
-- `sql/business_analysis.sql`: seven new SQLite-compatible reports using aggregates, CASE, CTEs and window functions.
+- `analyze.py`: reproducible Python pipeline.
+- `sql/business_analysis.sql`: seven SQLite-compatible reports using aggregates, CASE, CTEs and window functions.
 - `outputs/`: clean data, SQLite database, CSV reports and summary metrics.
 - `powerbi/`: dashboard construction guide and suggested DAX measures.
 - `reference/`: upstream Power BI dashboard and SQL queries (unchanged reference assets; not original work by the portfolio owner).
@@ -37,5 +45,5 @@ Prioritize evaluating clothing assortment and inventory given its revenue share.
 ## Power BI
 On Windows, open Power BI Desktop, import `outputs/customer_clean.csv`, and follow `powerbi/dashboard_guide.md` to rebuild the dashboard. The reference PBIX may need its original data connection replaced; it has not been opened or refreshed in this environment.
 
-## Attribution and portfolio use
-Based on Amlan Mohanty's open-source tutorial, copyright 2025 Amlan Mohanty. Retain LICENSE. New pipeline, SQL reports and guidance were prepared with AI assistance; review, run, and explain these yourself before presenting them as skills demonstrated in a résumé. Do not claim authorship of the upstream dashboard.
+## Project credits and license
+Maintained by Ayush Choudhary. This portfolio adaptation uses the dataset and reference assets from Amlan Mohanty's [MIT-licensed customer analysis tutorial](https://github.com/amlanmohanty1/customer-trends-data-analysis-SQL-Python-PowerBI). The Python pipeline, seven SQL reports and companion dashboard guide are AI-assisted additions. The source dataset's external provenance is not independently verified. See [LICENSE](LICENSE) for copyright and license terms.
