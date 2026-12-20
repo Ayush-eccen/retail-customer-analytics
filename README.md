@@ -58,4 +58,4 @@ The Python pipeline fills 37 missing ratings, creates customer segments and expo
 
 ## Source and license
 
-Portfolio adaptation maintained by Ayush Choudhary. The dataset and Power BI report are based on [Amlan Mohanty's MIT-licensed project](https://github.com/amlanmohanty1/customer-trends-data-analysis-SQL-Python-PowerBI). The reproducible analysis, SQL reports and web dashboard were extended with AI assistance. See [LICENSE](LICENSE).
+Maintained by **Ayush Choudhary**. [Source dataset and reference report](https://github.com/amlanmohanty1/customer-trends-data-analysis-SQL-Python-PowerBI) · [MIT License](LICENSE).
